@@ -1,11 +1,3 @@
-<!--
-DRAFT for owner review (done灯 0.4.5). Facts come from the 0.4.5 source tree and INSTALL.md.
-Open points for the owner, delete this comment before publishing:
-1. Diagnostics export text (FailureDiagnostics.swift readme) is being corrected by another agent; re-check the 诊断包 section after that lands.
-2. The model download path for local Ollama is performed by the Ollama app, not by done灯; wording here is deliberately limited to what done灯 itself does.
-3. The No-analytics / no-auto-update statement is based on a source search plus the release egress gates, not on a network capture of a shipped build.
--->
-
 # 隐私说明
 
 适用于 done灯 0.4.5。[English version below](#privacy-notice)
