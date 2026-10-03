@@ -1,0 +1,39 @@
+<meta charset="utf-8">
+<!-- 渲染：Chrome headless 1200x520 @2x，输出 ../hero.png。字体来自 done灯 0.4.5 asset/font-packs：站酷快乐体（标题）、龙藏体（手写）、MiSans（正文）。 -->
+<style>
+@font-face{font-family:ZC;src:url("file:///Users/carl2077/projects/done-lamp-045-shots/asset/font-packs/站酷快乐体.ttf")}
+@font-face{font-family:MI;src:url("file:///Users/carl2077/projects/done-lamp-045-shots/asset/font-packs/MiSans.ttf")}
+@font-face{font-family:LC;src:url("file:///Users/carl2077/projects/done-lamp-045-shots/asset/font-packs/龙藏体.ttf")}
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1200px;height:520px;overflow:hidden}
+.hero{position:relative;width:1200px;height:520px;overflow:hidden;border-radius:28px;font-family:MI;color:#4B3322;
+  background:radial-gradient(700px 500px at 100% 0%,#FFD2BF 0%,transparent 60%),radial-gradient(700px 520px at 0% 40%,#FFE9A6 0%,transparent 62%),radial-gradient(600px 500px at 70% 100%,#FFE1C9 0%,transparent 60%),#FFF6EA}
+.pill{position:absolute;left:64px;top:52px;background:rgba(255,255,255,.8);border-radius:999px;padding:8px 18px;font:600 18px MI;letter-spacing:1px}
+.pill b{color:#FF8A3D}
+h1{position:absolute;left:58px;top:100px;font:400 140px/1 ZC;letter-spacing:-2px}
+h1 em{font-style:normal;color:#FF8A3D}
+.sub{position:absolute;left:64px;top:262px;font:27px/1.5 MI;font-weight:500;width:640px}
+.hand{position:absolute;left:64px;top:372px;font:34px LC;color:#B0663A}
+.chips{position:absolute;left:64px;bottom:48px;display:flex;gap:12px}
+.chips span{background:#fff;border-radius:999px;padding:8px 18px;font:600 18px MI;box-shadow:0 6px 16px rgba(220,140,80,.14)}
+.chips i{font-style:normal;display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:8px;background:var(--c)}
+.card{position:absolute;width:210px;height:280px;border-radius:14px;overflow:hidden;background:#fff;box-shadow:0 18px 36px rgba(160,90,40,.22);border:5px solid #fff}
+.card img{width:100%;height:100%;object-fit:cover;object-position:top}
+.c1{left:700px;top:150px;transform:rotate(-9deg)}
+.c2{left:830px;top:118px;transform:rotate(-1deg);z-index:2}
+.c3{left:960px;top:150px;transform:rotate(8deg)}
+.pet{position:absolute;left:748px;top:318px;width:168px;image-rendering:pixelated;z-index:3;filter:drop-shadow(0 8px 10px rgba(160,90,40,.25))}
+.tag{position:absolute;z-index:3;background:#FF8A3D;color:#fff;font:22px ZC;padding:6px 14px;border-radius:12px;transform:rotate(-6deg);left:1000px;top:96px}
+</style>
+<div class="hero">
+  <div class="pill">macOS 菜单栏小灯 · <b>免费下载</b></div>
+  <h1>done<em>灯</em></h1>
+  <p class="sub">做完一件事按一下，灯亮一下、响一声。<br>晚上 11 点，把一天收成一张好看的日报。</p>
+  <p class="hand">今天也完成了 8 件小事 ✦</p>
+  <div class="chips"><span><i style="--c:#FFC93C"></i>手帐</span><span><i style="--c:#FF9E7A"></i>像素</span><span><i style="--c:#7CC99A"></i>奶油</span><span>跟随你的桌宠</span></div>
+  <div class="card c1"><img src="../report-pixel.png"></div>
+  <div class="card c2"><img src="../report-journal.png"></div>
+  <div class="card c3"><img src="../report-cream.png"></div>
+  <img class="pet" src="file:///Users/carl2077/projects/done-lamp-045-shots/asset/pet-packs/official/Bot_default/runtime/states/success/00.png">
+  <div class="tag">三种日报样式</div>
+</div>
