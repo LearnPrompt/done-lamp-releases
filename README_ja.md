@@ -24,7 +24,7 @@
 | 対応 OS | macOS 14.0 以降 |
 | 対応 Mac | Apple Silicon と Intel、1 つのインストーラーで両方に対応 |
 | 署名と公証 | Developer ID 署名済み、Apple の公証済み（チケット添付） |
-| ダウンロード | `done-lamp-0.4.5.dmg` · サイズ TBD |
+| ダウンロード | `done-lamp-0.4.5.dmg` · 約 25.0 MB |
 
 アップグレードしても記録と設定は引き継がれます。今回の変更点は [CHANGELOG](./CHANGELOG.md) または [リリースページ](https://github.com/LearnPrompt/done-lamp/releases/tag/v0.4.5) をご覧ください。
 

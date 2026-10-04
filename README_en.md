@@ -24,7 +24,7 @@ Full steps in [INSTALL.md](./INSTALL.md), what changed in each version in the [C
 | Requires | macOS 14.0 or later |
 | Supported Macs | Apple Silicon and Intel, one installer for both |
 | Signing | Developer ID signed, notarized by Apple, ticket stapled |
-| Download | `done-lamp-0.4.5.dmg` · size TBD |
+| Download | `done-lamp-0.4.5.dmg` · about 25.0 MB |
 
 Your records and settings carry over when you upgrade. What changed in this version: see the [CHANGELOG](./CHANGELOG.md) or the [release page](https://github.com/LearnPrompt/done-lamp/releases/tag/v0.4.5).
 

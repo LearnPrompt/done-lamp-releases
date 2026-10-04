@@ -1,4 +1,3 @@
-<!-- DRAFT：0.4.5 发布前，TBD 处需在签名公证后填写 -->
 # 安装和开始使用 done灯 0.4.5
 
 需要 macOS 14.0 或更高版本；Apple Silicon 与 Intel 使用同一个安装包。不需要安装开发工具，也不需要登录 GitHub。
@@ -53,10 +52,10 @@
 
 ## 安装包校验
 
-文件：`done-lamp-0.4.5.dmg`，TBD 字节（约 TBD MB）。
+文件：`done-lamp-0.4.5.dmg`，24,982,486 字节（约 25.0 MB）。
 
-SHA-256：`TBD`
+SHA-256：`c2836111991ba8a5c12140fb921434e23241ed2bd29535250514a79930dc42d6`
 
 安装包已通过 Developer ID 签名、Apple 公证与装订。系统权限、账号和模型需要在使用者自己的 Mac 上配置。校验方法：在终端运行 `shasum -a 256 done-lamp-0.4.5.dmg`，结果应与上面一致。
 
-<sub>给开发者：构建修订 TBD。</sub>
+<sub>给开发者：构建修订 `fb8509aec057863b1bf37e3561c2cecc1745c2be`。</sub>
