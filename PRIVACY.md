@@ -2,7 +2,7 @@
 
 适用于 done灯 0.4.5。[English version below](#privacy-notice)
 
-一句话：记录、截图和日报都放在你自己的 Mac 上。done灯 没有账号体系，不做使用统计，也没有自动更新检查。只有你主动选了在线识别，截图才会发给你选的那个服务。
+一句话：记录、截图和日报都放在你自己的 Mac 上。done灯 没有账号体系，不做使用统计。默认每天检查一次新版本，可以在设置中关闭。只有你主动选了在线识别，截图才会发给你选的那个服务。
 
 ## 存在你 Mac 上的内容
 
@@ -52,9 +52,11 @@ done灯 在本机自动保留最近 30 天、最多 4000 条、不超过 4 MiB �
 
 ## 联网说明
 
-done灯 自己发出的网络请求只有这几类：把截图发给你选的识别服务、测试连接和刷新模型列表、下载 Ollama。源码里没有使用统计、崩溃上报或自动更新检查。每次发布前的检查会扫描源码和安装包引用的系统接口，并在禁网环境里跑一遍仅记录流程。
+done灯 自己发出的网络请求只有这几类：把截图发给你选的识别服务、测试连接和刷新模型列表、下载 Ollama，以及检查和下载应用更新。源码里没有使用统计或崩溃上报。每次发布前的检查会扫描源码和安装包引用的系统接口，并在禁网环境里跑一遍仅记录流程。
 
 系统自己的行为不在 done灯 控制范围内，比如 macOS 首次打开下载来的 App 时向 Apple 核验公证。Codex、Ollama 和各模型服务也有各自的数据政策。
+
+更新检查通过 Sparkle 从 GitHub（raw.githubusercontent.com）读取已签名的更新清单。检查请求包含应用版本和常规 HTTP 信息（例如 IP 地址），不上传记录、截图、日报、诊断包或密钥，不发送系统信息统计。下载从 GitHub Release 及其下载 CDN 获取安装包；更新清单和安装包均校验签名。默认只自动检查，安装前会提示确认；自动检查可在设置中关闭，手动检查仍可使用。此功能独立于识别方式，包括选择「仅记录」时。
 
 ## 有疑问
 
@@ -68,7 +70,7 @@ done灯 自己发出的网络请求只有这几类：把截图发给你选的识
 
 Applies to done lamp 0.4.5. [中文在上方](#隐私说明)
 
-In short: your records, screenshots and reports stay on your own Mac. done lamp has no accounts, collects no usage statistics and has no automatic update check. A screenshot only leaves your machine if you choose an online recognition mode, and then it goes to the service you chose.
+In short: your records, screenshots and reports stay on your own Mac. done lamp has no accounts, collects no usage statistics and checks for updates once a day by default; you can turn this off in Settings. A screenshot only leaves your machine if you choose an online recognition mode, and then it goes to the service you chose.
 
 ## What is stored on your Mac
 
@@ -118,9 +120,11 @@ It does not contain: screenshots, record text, API keys or tokens, or any model 
 
 ## Network access
 
-The only network requests done lamp makes itself are: sending a screenshot to the recognition service you chose, testing a connection or refreshing a model list, and downloading Ollama. The source has no usage analytics, crash reporting or automatic update check. Before each release, checks scan the source and the system interfaces the app binary links against, and run the Record only flow with the network blocked.
+The only network requests done lamp makes itself are: sending a screenshot to the recognition service you chose, testing a connection or refreshing a model list, downloading Ollama, and checking for and downloading application updates. The source has no usage analytics or crash reporting. Before each release, checks scan the source and the system interfaces the app binary links against, and run the Record only flow with the network blocked.
 
 Behavior of the system itself is outside done lamp's control, such as macOS checking notarization with Apple the first time a downloaded app is opened. Codex, Ollama and each model service have their own data policies.
+
+Sparkle retrieves a signed update feed from GitHub (raw.githubusercontent.com). Update requests include the application version and ordinary HTTP information such as your IP address, but no records, screenshots, reports, diagnostic archives or credentials. System profile collection is disabled. Updates download from GitHub Releases and its download CDN; both the feed and archive signatures are verified. By default the app checks automatically and prompts before installation. Automatic checks can be disabled in Settings while manual checks remain available. Updates are independent of the recognition mode, including Record only.
 
 ## Questions
 

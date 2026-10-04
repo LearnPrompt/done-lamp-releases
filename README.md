@@ -36,13 +36,13 @@
 
 | 项目 | 信息 |
 | --- | --- |
-| 版本 | `0.4.5 (16)` · 内测版 |
+| 版本 | `0.4.5 (18)` · 正式版候选 |
 | 能装在哪 | macOS 14.0 或更高版本 |
 | 支持的 Mac | Apple Silicon 与 Intel，一个安装包都能用 |
 | 签名与公证 | Developer ID 签名，已通过 Apple 公证并装订凭据 |
-| 下载文件 | `done-lamp-0.4.5.dmg` · 约 25.0 MB |
+| 下载文件 | `done-lamp-0.4.5.dmg` · 约 26.0 MB |
 
-升级后记录和设置都会保留。这版改了什么，看 [CHANGELOG](./CHANGELOG.md) 或 [Release 页面](https://github.com/LearnPrompt/done-lamp/releases/tag/v0.4.5)。
+首次升级到本版需要手动安装；之后可在应用内检查和安装新版本，自动检查可在设置中关闭。升级后记录和设置都会保留。这版改了什么，看 [CHANGELOG](./CHANGELOG.md) 或 [Release 页面](https://github.com/LearnPrompt/done-lamp/releases/tag/v0.4.5)。
 
 ## 为什么要一盏灯
 

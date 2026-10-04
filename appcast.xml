@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+  <channel>
+    <title>done灯 更新</title>
+    <link>https://github.com/LearnPrompt/done-lamp/releases</link>
+    <description>done灯 macOS 正式版更新</description>
+    <item>
+      <title>done灯 0.4.5</title>
+      <pubDate>Sun, 04 Oct 2026 15:21:07 +0000</pubDate>
+      <sparkle:version>18</sparkle:version>
+      <sparkle:shortVersionString>0.4.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/LearnPrompt/done-lamp/releases/download/v0.4.5/done-lamp-0.4.5.dmg" sparkle:edSignature="Q4r7eCYMnzjBMx9stMQUBRnxdtXnwJgKtOMQUwPuO8SK230CP4drjE9uCL63zQhmlQ8WWYkL4T4+ToYFFjQ4Bw==" length="25965833" type="application/octet-stream"></enclosure>
+    </item>
+  </channel>
+</rss><!-- sparkle-signatures:
+edSignature: o+s1dQyE9RZEgxCGe9JzSi3wD6uTryiuWfrJr8ax/NIbhra4Sj3YrRX2M5ZbDQEoa+L9YgHY2Wrq3kU7qloSAw==
+length: 1157
+-->
