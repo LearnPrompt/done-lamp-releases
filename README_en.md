@@ -20,7 +20,7 @@ Full steps in [INSTALL.md](./INSTALL.md), what changed in each version in the [C
 
 | Item | Details |
 | --- | --- |
-| Version | `0.4.5 (18)` · release candidate |
+| Version | `0.4.5 (18)` · stable release |
 | Requires | macOS 14.0 or later |
 | Supported Macs | Apple Silicon and Intel, one installer for both |
 | Signing | Developer ID signed, notarized by Apple, ticket stapled |
